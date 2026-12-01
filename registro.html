@@ -929,7 +929,7 @@
             correoAprobadoRegistro = res.correo;
             $("#modal-registro-exitoso").classList.remove("oculto");
           } else {
-            window.location.href = "index2.html";
+            window.location.href = "index.html";
           }
         } else {
           ponerError("fa-codigo", res.mensaje);
@@ -943,7 +943,7 @@
 
       $("#btn-reg-continuar").addEventListener("click", () => {
         if (correoAprobadoRegistro) Servidor.crearSesion(correoAprobadoRegistro);
-        window.location.href = "index2.html";
+        window.location.href = "index.html";
       });
 
       $("#btn-enviar-codigo").addEventListener("click", async () => {
@@ -1044,7 +1044,7 @@
       });
 
       if (Servidor.sesionActual()) {
-        window.location.replace("index2.html");
+        window.location.replace("index.html");
       } else {
         if (window.location.hash === "#login") {
           mostrarVista("login");
